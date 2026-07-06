@@ -1,0 +1,96 @@
+{
+  "name": "hulu_pharma_hub",
+  "description": "Pharmacy Management System",
+  "author": "Yonas Tedela",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node .next/standalone/server.js",
+    "electron": "electron .",
+    "electron-dev": "concurrently \"npm run dev\" \"wait-on http://localhost:3000 && electron .\"",
+    "electron-pack": "rimraf dist .next && npm run build && electron-builder --win"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@hookform/resolvers": "^5.2.2",
+    "@shadcn/ui": "^0.0.4",
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "concurrently": "^9.2.1",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^12.34.3",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
+    "lucide-react": "^0.575.0",
+    "mysql2": "^3.17.4",
+    "next": "^15.5.6",
+    "next-auth": "^4.24.13",
+    "next-pwa": "^5.6.0",
+    "qrcode.react": "^4.2.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-hook-form": "^7.72.0",
+    "react-signature-canvas": "^1.1.0-alpha.2",
+    "recharts": "^3.7.0",
+    "resend": "^6.9.2",
+    "sharp": "^0.34.5",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.5.0",
+    "uuid": "^13.0.0",
+    "wait-on": "^9.0.10",
+    "xlsx": "^0.18.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/file-saver": "^2.0.7",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "app-builder-bin": "^5.0.0-alpha.12",
+    "autoprefixer": "^10.4.27",
+    "cross-env": "^10.1.0",
+    "electron": "^37.10.3",
+    "electron-builder": "^26.15.2",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5"
+  },
+  "build": {
+    "appId": "com.hulu.pharma",
+    "productName": "Hulu Pharma Hub",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "package.json",
+      "public/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": ".next",
+        "to": ".next"
+      }
+    ],
+    "asarUnpack": [
+      ".next/**"
+    ],
+    "asar": true,
+    "win": {
+      "target": "portable",
+      "icon": "electron/icon.ico",
+      "artifactName": "${productName}-${version}.${ext}"
+    },
+    "portable": {
+      "requestExecutionLevel": "user",
+      "unpackDirName": "hulu-pharma-hub-temp"
+    }
+  }
+}

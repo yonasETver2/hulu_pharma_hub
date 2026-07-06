@@ -1,0 +1,146 @@
+export const LABELS = {
+  /**for login page */
+  logIn: {
+    en: "Login",
+    am: "ይግቡ",
+  },
+  signUp: {
+    en: "SignUp",
+    am: "ይመዝገቡ",
+  },
+  userName: {
+    en: "Email/User Name",
+    am: "ኢሜል/የተጠቃሚ ስም",
+  },
+  emailAdress: {
+    en: "Email Adress",
+    am: "የኢሜል አድራሻ",
+  },
+  userNameOnly: {
+    en: "User Name",
+    am: "የተጠቃሚ ስም",
+  },
+  passWord: {
+    en: "Password",
+    am: "የሚስጥር ቃል",
+  },
+  confirmPassWord: {
+    en: "Confirm Password",
+    am: "የሚስጥር ቃልቃል ያረጋግጡ",
+  },
+  signUpNow: {
+    en: "SignUp Now",
+    am: "አሁን ይመዝገቡ",
+  },
+  haveAccount: {
+    en: "Have an account?",
+    am: "አካውንት አሎት?",
+  },
+  notMember: {
+    en: "Not a member?",
+    am: "አባል አይደሉም?",
+  },
+  signUpGoogle: {
+    en: "SignUp with Google",
+    am: "በጉግል ይመዝገቡ",
+  },
+  errReq: {
+    en: "All fields are required",
+    am: "ሁሉም ቦታዎች መሞላት አለባቸው",
+  },
+  errEmailFormat: {
+    en: "Invalid email format",
+    am: "የተሳሳተ የኢሜል አቀማመጥ",
+  },
+  errPassword: {
+    en: "Passwords do not match",
+    am: "የማይመሳሰል የሚስጠር ቃል",
+  },
+  /**For stock out */
+  stockIn: {
+    en: "Stock In",
+    am: "ወደ መደበር",
+  },
+  stockOut: {
+    en: "Store to Dispensary",
+    am: "ከመደብር ወደ መድሃኒት ቤት",
+  },
+  report: {
+    en: "Report",
+    am: "ሪፖርት",
+  },
+  dispensary: {
+    en: "Dispensary",
+    am: "መድሃኒት ቤት",
+  },
+  casher: {
+    en: "Casher",
+    am: "ገንዘብ ተቀባይ",
+  },
+  role: {
+    en: "Assign Role",
+    am: "ሃላፊነት ይስጡ",
+  },
+  translations: {
+    en: {
+      required: "Required",
+      expired: "Drug already expired",
+      mustPositive: "Must be > 0",
+      priceWarning: "Price exceeds 2000",
+      numberCanBe: "Must be > 0",
+      zeroPositive: "Must be ≥ 0",
+      paidAmount: "Cannot exceed Total Payment", 
+      expiryDate: "Expiry Date",
+      packing: "Packaging",
+      pricePerPack: "Price per Pack",
+      totalUnit: "Total Units",
+      stockedDate: "Stocked Date",
+      stockMustThree: "Stocked date must be today or within the last 3 days",
+      mustContainLetterNum: "Must contain letters & numbers",
+      atListTwoChar: "At least 2 characters",
+      dosageForm: "Format: 500mg",
+      dosageWarning: "Number exceeds 100,000",
+      genericName: "Generic Name",
+      brandName: "Brand Name",
+      dosageFormMsg: "Dosage Form",
+      drugCategory: "Drug Category",
+      drugType: "Drug Type",
+      prescription: "Prescription required",
+      batchNumber: "Lot / Batch Number",
+      letterNumCombination: "Must contain letters | numbers combination",
+      onlyLetterSpace: "Only letters and spaces",
+      invalidPhone: "Invalid phone number",
+      invalidEmail: "Invalid email format",
+    },
+    am: {
+      required: "ያስፈልጋል",
+      expired: "መድሃኒቱ ተበላሽቷል",
+      mustPositive: "ከ 0 በላይ መሆን አለበት",
+      priceWarning: "ዋጋ 200,000 አልፏል",
+      numberCanBe: " መሆን አለበት > 0",
+      zeroPositive: "መሆን አለበት ≥ 0",
+      paidAmount: "ከአጠቃላይ ክፍያ መብለጥ የለበትም",
+      expiryDate: "የማብቂያ ቀን",
+      packing: "ማሸጊያ",
+      pricePerPack: "ዋጋ በመሽጊያ",
+      totalUnit: "አጠቃላይ መጠን",
+      stockedDate: "የተከማቸበት ቀን",
+      stockMustThree: "የመከማቻ ቀን ዛሬ ወይም ባለፉት 3 ቀናት መሆን አለበት",
+      mustContainLetterNum: "ቃላት እና ቁጠር መሆን አለበት",
+      atListTwoChar: "ቢያንስ 2 ቃላት መሆን አለበት",
+      dosageForm: "ቅርፅ: 500mg",
+      dosageWarning: "ቁጥር ከ100,000 በልጧል",
+      genericName: "የጋራ ስም",
+      brandName: "የምርት ስም",
+      dosageFormMsg: "የቅመም መጠን",
+      drugCategory: "የመዳኒት ምድብ",
+      drugType: "የመዳኒት አይነት",
+      prescription: "ማዘዣ ያስፈልጋል",
+      batchNumber: "ሊስተካከል የማችል",
+      letterNumCombination: "ፊደላት መያዝ አለበት | የቁጥር ጥምረት",
+      onlyLetterSpace: "ቃላት እና ባዶ ቦታ ብቻ",
+      invalidPhone: "የተሳሳተ ስልክ ቁጥር",
+      invalidEmail: "የተሳሳተ ኢሜል"
+    },
+  },
+};
